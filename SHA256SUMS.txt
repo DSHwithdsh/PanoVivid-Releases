@@ -1,2 +1,2 @@
-19864b3df62509b4ada30d99ba1c23b67e75facef7a43800e267653574ec002f  PanoVivid-1.1.0-b6209300-API26-core-unsigned.hap
-beb732b787b9d8ef1a96f8b83e4076eed52a760f07489aafabde6dc0b7a5163d  PanoVivid-1.1.0-b6209300-API26-unsigned.hap
+bd8c4566a53cab4a80af13bc59882de3a9e1ceecf2893219335104ea4c512d89  PanoVivid-1.1.1-b6209363-API26-core-unsigned.hap
+f7930c5320f9faebc7cd17accc764e9e94250c37401cecfa5c87a91943e4758c  PanoVivid-1.1.1-b6209363-API26-unsigned.hap
