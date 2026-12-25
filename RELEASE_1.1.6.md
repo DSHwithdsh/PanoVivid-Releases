@@ -1,5 +1,7 @@
 # Panoplayer（幻瞳界域）1.1.6 · HarmonyOS b6209425
 
+- [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
+
 ## 本版更新
 
 ### 新增
@@ -34,7 +36,7 @@ Panoplayer 是一款面向 HarmonyOS 的全景影像播放器。默认以 360° 
 
 - [HarmonyOS 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases) · [1.1.6 更新内容与完整用法](RELEASE_1.1.6.md) · [更新日志](CHANGELOG.md) · [SHA-256 校验清单](SHA256SUMS.txt)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)。
-- [iOS / iPadOS 与 Android 1.0.8 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) · [iOS 功能说明](RELEASE_1.0.8_IOS.md) · [Android 功能说明](RELEASE_1.0.8_ANDROID.md)
+- [iOS / iPadOS 1.0.8 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) · [iOS 功能说明](RELEASE_1.0.8_IOS.md)
 
 ## 当前版本完整功能与使用方法
 

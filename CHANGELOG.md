@@ -1,3 +1,24 @@
+# Panoplayer（幻瞳界域）1.1.6 · Android 1.1.6-android.12（11602）
+
+## 本版更新
+
+### 新增
+
+- 从 Android 1.0.8 升级到全景播放器。视频和照片共用九种镜头，支持 360°、180° 半球、立体与 VR 观看。可在内置示例里练习，再把当前视角保存为照片。
+- 长按全景视频选择人物或物体，调整构图和跟随速度。支持人物编号、自动取景、录制跟随轨迹及手动接管。可导出镜头轨迹，分享给拥有相同视频的人。
+- 可分享原片与进度，也可只分享播放位置。新增移动端与桌面端布局切换、键盘与手写笔操作、窗口适配及系统画中画控制。
+
+### 修复
+
+- 修复部分 B 站视频在读取详情时出现 HTTP 412，以及取到播放地址后音视频分段返回 HTTP 403 的问题。新增授权状态复核，切换账号、刷新二维码或更换分集后不再沿用旧请求的结果。
+- 修正部分全景视频上下颠倒和上下立体画面的眼位选择，使跟随取样与屏幕方向一致。
+- 修复片尾重播黑屏、切换视频后旧提示残留和高精度取景崩溃。文件权限失效时可重新选择原片，保留原进度、收藏和片单。
+- 改善暂停微调、选点取消、后台恢复与小窗口布局。保存照片或二维码前逐张确认，取消保存会清理未完成的文件。
+
+- [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
+
+---
+
 # Panoplayer（幻瞳界域）1.1.6 · HarmonyOS b6209425
 
 ## 本版更新
