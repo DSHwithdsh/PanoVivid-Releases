@@ -1,3 +1,25 @@
+# Panoplayer（幻瞳界域）1.1.6 · iOS / iPadOS b29
+
+适用于 iOS / iPadOS 17 及以上的 arm64 设备。**IPA 未签名，安装前需自行签名。** 覆盖升级时请保留原应用标识、签名团队和钥匙串权限，以便读取旧资料库。
+
+## 本版更新
+
+### 新增
+
+- 从 iOS 1.0.8 升级后，视频和照片可以使用九种全景镜头。支持 180° 半球、VR 分屏、取景保存和系统画中画。
+- 长按全景画面追踪主体，或通过人物编号选点。可选构图、跟随速度与自动取景，支持录制和分享视角轨迹。
+- 本地投送可选原片与进度、智能投送或仅发进度。iPad 增加桌面布局、键盘、触控板和 Apple Pencil 操作。
+
+### 调整与修复
+
+- 本版专注全景播放。旧普通模式记录保留进度并以球面打开。平面影片会变形，需要平面播放时可保留 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
+- 修复暂停连续跳转后旧画面干扰取景、重启续播位置不正确、选点时快捷键误操作及触控板松手后画面漂移。
+- 改进同名影片匹配、进度与原片分次送达的处理。手动发送原片、保存取景和登录二维码时逐次确认。
+
+- [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
+
+---
+
 # Panoplayer（幻瞳界域）1.1.6 · Android 1.1.6-android.12（11602）
 
 ## 本版更新

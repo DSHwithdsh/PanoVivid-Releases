@@ -1,11 +1,15 @@
 # Panoplayer（幻瞳界域）1.1.6
 
-Panoplayer 是一款面向 HarmonyOS 和 Android 的全景影像播放器。默认以 360° 全景打开视频，可切换至 180° 半球，也能打开全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
+Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。默认以 360° 全景打开视频，可切换至 180° 半球，也能打开全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
 - [HarmonyOS 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases) · [1.1.6 更新内容与完整用法](RELEASE_1.1.6.md) · [更新日志](CHANGELOG.md) · [SHA-256 校验清单](SHA256SUMS.txt)
 - [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
-- 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)或 [Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
-- [iOS / iPadOS 1.0.8 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) · [iOS 功能说明](RELEASE_1.0.8_IOS.md)
+- [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
+- 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
+
+## iOS / iPadOS 安装与使用
+
+适用于 iPhone 和 iPad，最低系统 17。**IPA 未签名，核对 SHA-256 后需自行签名安装。** 覆盖升级请保留应用标识、签名团队与钥匙串权限。首次使用可在「主页 → 导入」练习全景，或从文件和相册打开视频、照片。长按视频画面可以跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。旧普通视频会按全景打开，平面画面可能变形。详见 [iOS 完整用法与设备限制](RELEASE_1.1.6_IOS.md)。
 
 ## Android 安装与使用
 

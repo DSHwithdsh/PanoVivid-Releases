@@ -36,7 +36,7 @@ Panoplayer 是一款面向 HarmonyOS 的全景影像播放器。默认以 360° 
 
 - [HarmonyOS 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases) · [1.1.6 更新内容与完整用法](RELEASE_1.1.6.md) · [更新日志](CHANGELOG.md) · [SHA-256 校验清单](SHA256SUMS.txt)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)。
-- [iOS / iPadOS 1.0.8 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) · [iOS 功能说明](RELEASE_1.0.8_IOS.md)
+- [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
 
 ## 当前版本完整功能与使用方法
 
