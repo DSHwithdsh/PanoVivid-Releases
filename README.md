@@ -1,8 +1,8 @@
-# Panoplayer（幻瞳界域）1.1.6
+# Panoplayer（幻瞳界域）
 
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。默认以 360° 全景打开视频，可切换至 180° 半球，也能打开全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
-- [HarmonyOS 下载](https://github.com/DSHwithdsh/PanoVivid-Releases/releases) · [1.1.6 更新内容与完整用法](RELEASE_1.1.6.md) · [更新日志](CHANGELOG.md) · [SHA-256 校验清单](SHA256SUMS.txt)
+- HarmonyOS 1.1.7 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.7/PanoVivid-1.1.7-b6209427-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.7/PanoVivid-1.1.7-b6209427-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.1.7.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.7/SHA256SUMS-1.1.7-b6209427.txt)
 - [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
 - [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
@@ -15,13 +15,15 @@ Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像�
 
 Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同签名 1.0.8 预览版可直接覆盖升级。打开「主页 → 导入」练习全景，或在「网络串流」粘贴链接。可在「设置 → 插件与 B 站账号」选择是否启用 B 站。Android 使用系统选择器、分享面板和画中画。九种镜头、跟随录制、照片导出及兼容性详见 [Android 完整用法](RELEASE_1.1.6_ANDROID.md)。
 
+[各平台更新日志](CHANGELOG.md) · [各平台 SHA-256 校验清单](SHA256SUMS.txt)
+
 ## HarmonyOS 当前版本完整功能与使用方法
 
 ### 第一次使用
 
 首次打开点「导入 → 使用全景示例练习」，或选择自己的全景视频、照片。跟随提示拖动画面，用双指或鼠标滚轮缩放，再点复位。可跳过缩放或整个教程。在「设置 → 使用教程」可重新练习。
 
-在更新日志中点「试一试投送偏好」，可预览三种方式发送的内容。选择「保留当前设置」或返回即可退出，明确保存才会改变偏好。练习不会开启投送或发送文件。
+在更新日志中点「从文件选视频」，可直接选择本机的全景视频。点「试一试投送偏好」，可预览三种方式发送的内容。选择「保留当前设置」或返回即可退出，明确保存才会改变偏好。练习不会开启投送或发送文件。
 
 1. 点击「主页 → 导入」，在「视频」或「全景照片」下选择「从文件选择」或「从相册选择」。整理视频只需保留访问地址，原片留在原位置。
 2. 单指拖动画面改变观察方向。双指捏合缩放。轻点画面显示控制栏，用左侧镜头键切换视角，左上角返回。
@@ -81,7 +83,18 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 
 在「视角」选「自然广角」，先试均衡。街道、室内可试建筑，滑杆可调节单眼长边视角。切到「投影盘」，左右依次经过等距展开、帕尼尼、透视、球极、等距鱼眼、等立体角，上推扩大视野。靠近刻度会吸附，极限视野随画幅受限。球极保留注视方向，想直接俯看地面可选小行星。拖动投影盘时，面板的其他内容会淡出。松手后重新显示。
 
-「画面 → 片源」控制视频的输入布局，可自动读取标记，也可选择单目、上下或左右。「画面 → VR 分屏」用于眼镜观看，使用每眼 90° 的自然视角，在手机上请求横屏。退出 VR 后恢复进入前的观看设置。分屏期间不回放轨迹。
+### 立体片源与 VR 眼镜
+
+在「播放设置 → 画面」选择片源排列。识别到立体画面时，还可以点播放页顶部的「上下」或「左右」标签直接打开设置。窄窗口未显示标签时请用右上角的播放设置。
+
+1. **看见两个画面**　先选「片源 → 自动」。支持读取 MP4 的常见立体标记和 WebM、MKV 视频轨的左右、上下排列标记。没有可用标记时保留整幅画面，按原片的实际排列手选「上下」或「左右」。一般全景选「单目」。
+2. **用手机或平板看**　默认显示左眼。点「单屏 → 右眼」可查看另一个角度。保存当前取景会使用选中的画面。切换眼位后，如需跟随原先的目标，请重新长按选择。
+3. **用 VR 眼镜看**　选择「VR 分屏」。两眼各用 90° 自然视角，手机会请求横屏。若远近颠倒，在「眼序」中选择原片左侧或上方对应哪只眼睛。单屏选眼不影响双眼排列。退出分屏后恢复原来的单屏选择，分屏期间不回放轨迹。
+4. **恢复自动识别**　同一地址再次打开会沿用手选的排列、眼序或单屏选择。点「眼序 → 默认」只恢复眼序，点「片源 → 自动」会清除手选排列、眼序和单屏选择，并退出双鱼眼拼接。选择其他地址时需单独设置。
+
+立体标记只描述画面排列。请根据拍摄范围另选「360° 球面」或「180° 半球」。单目素材分屏会让双眼看到相同的画面。行交错、棋盘格等特殊编码未适配，实际能否播放仍取决于系统解码器。网络视频须能读到相应的文件头信息。
+
+### 复位与智能跟随
 
 点左侧复位键返回片源起始视角。360° 可启用智能跟随估计相机行进方向。手动拖动或开启陀螺仪时，智能跟随暂停。关闭陀螺仪后回到自然视角，点「恢复跟随」可恢复。智能跟随依据画面运动估计拍摄者前进方向，无法锁定人物。
 
@@ -110,7 +123,7 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 - 短时遮挡时保持当前视角，连续确认相符图案后继续跟随。长时间遮挡、快速运动、极边缘和相似纹理可能导致丢失或跟错。可重新长按选择。选点不保存人脸身份，无法跨场景自动认人。
 - 主体追踪会临时暂停陀螺仪控制与轨迹回放。拖动、缩放、跳转或切换镜头可结束追踪。点「停止追踪」恢复之前的镜头与方向。
 - 在可跳转的点播视频中，锁定后点「姿态 → 录制跟随」。暂停时不计时，追踪中断或手动接管后仍可继续录制，点「停止并保存」结束。保存的是视角轨迹，无需重新编码视频。
-- 「画面 → 双鱼眼」只适用于规则左右双圆单目素材，可调镜头全角。具体相机的标定和拼接效果需用对应素材验证。
+- 「画面 → 双鱼眼」只适用于规则左右双圆单目素材，可调镜头全角。开关与角度按视频保存，双鱼眼拼接与立体分眼互斥。具体相机的标定和拼接效果需用对应素材验证。
 
 ### 录制和分享视角轨迹
 
@@ -263,4 +276,4 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 
 ## 安装
 
-在[发行页](https://github.com/DSHwithdsh/PanoVivid-Releases/releases)选择 HarmonyOS API 26、arm64 的未签名 HAP。完整版可启用 B 站插件，文件名含 core 的是精简版。两者使用同一应用标识，选择其一，按设备要求使用有效签名安装。覆盖更新需与原安装签名兼容。下载后可对照 [SHA-256 校验清单](SHA256SUMS.txt) 核验。
+鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.7/PanoVivid-1.1.7-b6209427-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.7/PanoVivid-1.1.7-b6209427-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.7/SHA256SUMS-1.1.7-b6209427.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
