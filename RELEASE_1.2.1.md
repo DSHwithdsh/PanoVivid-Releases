@@ -23,12 +23,43 @@
 
 第七阶段在一台开发机上使用模拟的收发端、系统事件和回执，配合本地协议服务完成回归。未进行实体双机、无线链路、真实 NAS 或公网 RTMP 测试。ARM64 模拟器上仍可见测试视频倒置。Mate 80 Pro Max 的硬件解码方向、立体眼序、10 位 HDR 与 HDR Vivid 截图、8K 持续播放、120 Hz 帧间隔与温升、陀螺仪和其他传感器仍待实测。
 
+## Android 1.2.1 本版更新
+
+- [Android 1.2.1 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-preview.apk) · [更新内容与完整用法](RELEASE_1.2.1_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-android.14.txt)
+
+自 Android 1.1.6 累计同步至鸿蒙 1.2.1 的通用功能。已安装 1.1.6 可以直接升级。
+
+### 新增
+
+- **资源检查** 在设置、文件夹和网络目录中按「可访问」「待确认」「失效」筛选。点击结果直接播放、定位目录或编辑连接，复核后才清理仍然失效的地址。
+- **投影盘演示** 第一次在视频或照片打开投影盘，光点会示范换镜头、调视野和按住预览。演示不改变当前取景，随时可以重看。
+- **逐层返回** 调镜头时先回镜头列表。进入设置、文件夹、网络目录与播放列表后，按系统返回键逐级退出。
+- **全景看点** 可以在同一帧记下多个方向。保存时间、朝向、镜头和视野，点进度条上方的圆点或数字，按小图和方位选一张卡片回看。
+- **180° 自动识别** 支持带正前方半球标记的 MP4、MKV 和 WebM。单屏手动拖动默认停在边缘。点顶部角度标签可以改为自由拖动，或单独指定某个视频的拍摄范围。
+- **立体眼位** 自动识别常见的上下、左右及反向排列，单屏可选预览眼，VR 分屏可校正眼序。每个视频分别记住范围、排列、眼序、预览眼和双鱼眼镜头全角。
+- **分享此刻** 用 Android 系统分享发送原片或播放链接，可附时间、方向和镜头。收到后可以稍后查看。本机进度更靠后时先让你选择。
+
+### 调整与修复
+
+- 播放本地视频时收到 B 站分享链接，选择播放后会切到新视频。点播放后立即离开插件页，迟到的结果不会重新打开播放器。
+- 打开播放器、照片、网络文件或 B 站页面后，读屏和键盘焦点只在当前页面移动。返回后恢复上一页的操作，点空白处不会误触下层按钮。
+- 躺卧观看时，转屏和回到应用后从当前视角继续。忽略上一次传感器订阅的延迟事件。减少静止、暂停或看照片时的重复绘制和状态刷新。
+- 关闭检查或取消打开网络片源时一并停止相关请求。换片后旧片源的识别结果不会替换新片源。退出投影盘后及时结束预览。
+- 文件夹迁移到子目录时保留重叠路径各自的进度。单条列表数据损坏不再影响其他视频。合并重复的视角和进度写入。
+- 点开视频后立即返回会取消等待。列表中的文件已移走、授权失效或内容为空时，可关闭提示返回资料库，或重新定位到原片。不会因为一次读取失败就移除收藏。
+- 发送播放信息前检查嵌套和多层转义的地址，过滤登录字段、授权链接和含文件路径的标题。普通公开链接保留原有编码。
+- 转向、片源和镜头可从播放页直接进入。手机竖屏使用下方半屏面板，横屏和宽窗口在右侧操作。拖动、捏合时临时隐藏控件。照片底部收为镜头、视野和取景。
+- 按屏幕已经显示的画面标记。视频继续播放、横竖屏切换时，面板保留打开那一刻。定位中可改选或取消，未确认的画面不会覆盖续播进度。修正部分 HLS 点播因首帧时间偏移而选错帧的问题。
+- 改善网络片源识别和手动选择的优先级。播放、取景与行进方向跟随使用相同眼位，切换 VR 后保留单屏选择。显示慢时可先播放。
+- 分开看点与进度条触控区域。锁按键仍可环顾，长按不会启动追踪。系统返回先处理设置和播放器，再回原目录。更新说明关闭后不再重复显示。
+- FTP 检查会复核根目录和子目录。串流检查会识别登录页面、跳转失败和临时不可用。网络文件播放失败时提示检查服务器和读取权限。
+
 ## 完整功能与用法
 
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
 - HarmonyOS 1.2.1 b6209505 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)
-- [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
+- [Android 1.2.1 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-preview.apk) · [更新内容与完整用法](RELEASE_1.2.1_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-android.14.txt)
 - [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
 
@@ -38,7 +69,11 @@ Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像�
 
 ## Android 安装与使用
 
-Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同签名 1.0.8 预览版可直接覆盖升级。打开「主页 → 导入」练习全景，或在「网络串流」粘贴链接。可在「设置 → 插件与 B 站账号」选择是否启用 B 站。Android 使用系统选择器、分享面板和画中画。九种镜头、跟随录制、照片导出及兼容性详见 [Android 完整用法](RELEASE_1.1.6_ANDROID.md)。
+Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预览包沿用同一调试签名，关闭应用调试。1.0.8 和 1.1.6 同签名预览版可覆盖升级。自行签名请下载 `-unsigned.apk`。
+
+从「主页 → 导入」打开全景照片、视频或练习示例。点顶部角度标签调整 180° 和立体眼位，打开「视角 → 投影盘」查看演示。点「看点 → 标记」记下当前画面和视角，通过进度条上方的标记预览和回看。在「播放 → 分享此刻」通过系统分享发送原片或观看位置。
+
+「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。详见 [Android 完整用法](RELEASE_1.2.1_ANDROID.md)。
 
 [各平台更新日志](CHANGELOG.md) · [各平台 SHA-256 校验清单](SHA256SUMS.txt)
 

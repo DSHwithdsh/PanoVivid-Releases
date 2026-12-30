@@ -3,7 +3,7 @@
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
 - HarmonyOS 1.2.1 b6209505 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.1.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)
-- [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
+- [Android 1.2.1 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-preview.apk) · [更新内容与完整用法](RELEASE_1.2.1_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-android.14.txt)
 - [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
 
@@ -13,7 +13,11 @@ Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像�
 
 ## Android 安装与使用
 
-Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同签名 1.0.8 预览版可直接覆盖升级。打开「主页 → 导入」练习全景，或在「网络串流」粘贴链接。可在「设置 → 插件与 B 站账号」选择是否启用 B 站。Android 使用系统选择器、分享面板和画中画。九种镜头、跟随录制、照片导出及兼容性详见 [Android 完整用法](RELEASE_1.1.6_ANDROID.md)。
+Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预览包沿用同一调试签名，关闭应用调试。1.0.8 和 1.1.6 同签名预览版可覆盖升级。自行签名请下载 `-unsigned.apk`。
+
+从「主页 → 导入」打开全景照片、视频或练习示例。点顶部角度标签调整 180° 和立体眼位，打开「视角 → 投影盘」查看演示。点「看点 → 标记」记下当前画面和视角，通过进度条上方的标记预览和回看。在「播放 → 分享此刻」通过系统分享发送原片或观看位置。
+
+「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。详见 [Android 完整用法](RELEASE_1.2.1_ANDROID.md)。
 
 [各平台更新日志](CHANGELOG.md) · [各平台 SHA-256 校验清单](SHA256SUMS.txt)
 
