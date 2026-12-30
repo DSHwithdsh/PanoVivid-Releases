@@ -2,7 +2,7 @@
 
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
-- HarmonyOS 1.2.0 b6209501 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.0/PanoVivid-1.2.0-b6209501-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.0/PanoVivid-1.2.0-b6209501-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.0.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.0/SHA256SUMS-1.2.0-b6209501.txt)
+- HarmonyOS 1.2.1 b6209505 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.1.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)
 - [Android 1.1.6 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-preview.apk) · [更新内容与完整用法](RELEASE_1.1.6_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-Android-1.1.6-android.12-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/SHA256SUMS-1.1.6-android.12.txt)
 - [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
@@ -92,6 +92,8 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 
 在「视角」选「自然广角」，先试均衡。街道、室内可试建筑，滑杆可调节单眼长边视角。切到「投影盘」，左右依次经过等距展开、帕尼尼、透视、球极、等距鱼眼、等立体角，上推扩大视野。靠近刻度会吸附，极限视野随画幅受限。球极保留注视方向，想直接俯看地面可选小行星。拖动投影盘时，面板的其他内容会淡出。松手后重新显示。
 
+首次选中投影盘时，光点会沿刻度演示换镜头、调视野和按住预览。演示不改变当前取景。点「知道了」或直接拖动即可结束，点角度旁的「演示」可重看。视频与照片共用这项提示。
+
 ### 立体片源与 VR 眼镜
 
 在「播放设置 → 画面」中，「范围」决定能看到多大一片场景，「片源」说明左右眼在视频里怎样排列，「输出」用于选择单屏观看或 VR 眼镜分屏。
@@ -173,6 +175,8 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 点击文件夹页或网络目录搜索框旁的盾牌按钮，打开「资源检查」。首页检查已收藏的文件夹和视频，进入文件夹后检查当前目录的直接条目与同目录的已保存地址。确认清理会复核地址，同步移除最近播放和各播放列表中的同地址记录。单独点星标取消收藏时，最近播放与列表中的条目保留。
 
 在「设置 → 资源检查」检测收藏、最近播放和播放列表。确认清理时会复核，只移除仍然失效的本机记录。离线和权限不足的记录可以保留，等恢复后再检查。网络文件的三点菜单可编辑或移除服务器连接。
+
+三个入口都可以点「可访问」「待确认」「失效」筛选，再点高亮卡片回到全部问题。全部可访问时直接显示可用项目。点结果右侧提示所在的行，可以播放视频、进入文件夹或服务器目录、修改连接，或前往关联的播放列表、收藏、最近播放和插件。精简版不含 B 站插件。清理会复核全部失效项，筛选只改变显示范围。
 
 ### 本地视频与文件夹
 
@@ -307,9 +311,24 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 
 新版本首次打开会显示本版更新，点「知道了」或用系统返回关闭后，同一版本不重复弹出。在设置的「关于」页面可以再次查看。侧载版的这个页面名为「关于与更新」，可在首次说明或设置里关闭自动检查，也能手动检查。自动检查默认开启，通常每 24 小时最多一次，仅向 GitHub 查询公开发布记录。发现对应版本的新版 HAP 后，可查看发行说明或前往 GitHub 下载，不会静默安装。商店版由商店管理更新。
 
+### 隐私与权限
+
+鸿蒙完整版和精简版均声明以下六项权限，与 1.2.0 相同。
+
+| 权限 | 用途 |
+| --- | --- |
+| `ohos.permission.DISTRIBUTED_DATASYNC` | 使用应用期间，经授权后用于同账号设备核对副本、协商补片和接续回执。拒绝后仍可在本机选择视频。 |
+| `ohos.permission.DETECT_GESTURE` | 在支持的设备上按智感握姿调整悬浮按钮的位置。 |
+| `ohos.permission.FILE_ACCESS_PERSIST` | 保留用户选定的文件或目录读取授权，供下次打开。 |
+| `ohos.permission.INTERNET` | 访问所选网络视频、文件服务器和在线服务，检查资源与公开更新。完整版还可使用 B 站插件。 |
+| `ohos.permission.GET_NETWORK_INFO` | 侧载版保留的网络状态读取权限。本版未发现主动调用网络状态查询接口的业务代码。 |
+| `ohos.permission.VIBRATE` | 在启用触感反馈时提供按键和手势振动。 |
+
+播放进度可包含片名、位置、视角和用于匹配副本的文件特征。不会把 NAS 密码、插件登录凭据、本机授权路径或解码请求头写入进度信息。投送原片或照片时系统需要读取你授权的原文件。网络链接可能含有站点自定义的私密参数，发送前请自行核对。
+
 ### 当前需要了解的限制
 
-- 本版的网络播放与接续测试使用本地服务、模拟器和模拟回执。实体 NAS、不同公网直播服务、两台真机间的投送与接续，以及真机 HDR、陀螺仪和其他传感器表现仍待实测。
+- 第七阶段在一台开发机上使用模拟的收发端、系统事件和回执，配合本地协议服务完成回归。未进行实体双机、无线链路、真实 NAS 或公网 RTMP 测试。ARM64 模拟器上仍可见测试视频倒置。Mate 80 Pro Max 的硬件解码方向、立体眼序、10 位 HDR 与 HDR Vivid 截图、8K 持续播放、120 Hz 帧间隔与温升、陀螺仪和其他传感器仍待实测。
 - 文件格式支持不是无限的。8K、特殊编码、复杂 HDR 和高码率网络片源可能出现兼容性或性能问题。
 - 全景模式仅沿用可播放的兼容基础层，FEL 增强层合成请使用支持它的 1.0.9 播放通路。
 - 底栏响应式布局与动画仍需更多机型实测。沉浸光感和智感握姿的能力范围由系统决定。
@@ -319,4 +338,4 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。同�
 
 ## 安装
 
-鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.0/PanoVivid-1.2.0-b6209501-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.0/PanoVivid-1.2.0-b6209501-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.0/SHA256SUMS-1.2.0-b6209501.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
+鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
