@@ -1,5 +1,5 @@
 9c6a4c1aecc3835b1600a2334eaeca7ae61cc4c0774221510c5d830371175a50  PanoVivid-1.2.2-b6209507-API26-unsigned.hap
 8f8f333736b25fd617c1230c4514992ee2f219bbec1c1dff892288638d72896f  PanoVivid-1.2.2-b6209507-API26-core-unsigned.hap
-eaac6d7dded3386d0457cc5cbbc91b854f68bcd0ff22200921ad8c012b1f56d1  PanoVivid-Android-1.2.1-android.14-preview.apk
-f2a9b2bfd2b9a72f8303ee23229a478dfa2b110578fff62a1b9f277c15509934  PanoVivid-Android-1.2.1-android.14-unsigned.apk
+eedc020ae4105bde391d041efbcf5b7933411b7a79d27a8f2f9ecfccd6350ff7  PanoVivid-Android-1.2.2-android.15-preview.apk
+adb892fcbfb94d156abf0db0c5fa8f71c4c5839fc52c2a563504076fccc9fde3  PanoVivid-Android-1.2.2-android.15-unsigned.apk
 4f89438da9487c37baa67bc538a4abc34dfe61aa5c73f384e5975c6003fdd160  PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa
