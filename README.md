@@ -2,7 +2,7 @@
 
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
-- HarmonyOS 1.2.1 b6209505 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.1.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)
+- HarmonyOS 1.2.2 b6209507 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-1.2.2-b6209507-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-1.2.2-b6209507-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.2.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-b6209507.txt)
 - [Android 1.2.1 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-preview.apk) · [更新内容与完整用法](RELEASE_1.2.1_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-android.14.txt)
 - [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
@@ -33,6 +33,8 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预�
 2. 单指拖动画面改变观察方向。双指捏合缩放。轻点画面显示控制栏。点左侧的镜头图标，直接选想看的视角。点左上角返回。
 3. 在「最近播放」点视频继续观看，点右侧的「…」可以查看看点、收藏或添加到列表。移除记录需要确认，不会删除原片和看点。「设置 → 播放 → 续播恢复视角」默认开启，会一起恢复上次的方向、镜头、视角大小和姿态偏好。来自列表的视频还会恢复原列表和播放模式。原列表或条目已移除时按单个视频播放。
 4. 想长期整理视频，可在「文件夹」收藏或在「列表」创建片单。已有播放地址请用「网络串流」。要从 NAS 逐级查找视频，请用「文件夹 → 网络文件」。
+
+**找不到本地视频时**，可按提示重新选择原片或恢复读取权限。如果已经进入播放页，点「返回」退出，或恢复文件后点「重试播放」。开启系统小窗时，播放失败也可直接退出。切集时会跳过读不到的本地视频，全部失效时停止尝试。
 
 ### 平板与电脑
 
@@ -92,7 +94,9 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预�
 
 点标题下方的转向标签，或打开「播放设置 → 转向」。选「手动拖动」可只用手指或鼠标环顾。选「陀螺仪」后再调防抖和躺卧观看。自然适合日常环顾，稳定加强微颤过滤，灵敏减少跟手延迟，电影让转向更缓和。躺下时拿稳设备，再开启「躺卧观看」，起身后关闭。想沿拍摄者的前进方向看，可选择「智能跟随」。
 
-在「视角」打开「自由投影」，用视场角滑杆调整单眼长边角度（45° 至 210°），用下方滑杆从圆柱逐渐过渡到鱼眼。鱼眼是观察效果，不能拼接原始鱼眼视频。切换镜头保留当前朝向，点复位键才回到起始方向。半球仅使用自然视角。
+**调整镜头**　在 360° 视频和全景照片的「视角」里，点一次未选中的「自由投影」或「自然广角」只切换镜头。再点已选镜头，或直接长按 400 毫秒，即可打开参数面板。点「重置」将自由投影恢复到 150°、曲率 50%，自然广角恢复到 120°、均衡模式。当前观看方向保持不变。
+
+在「自由投影」面板里，用视场角滑杆调整单眼长边角度（45° 至 210°），用下方滑杆从圆柱逐渐过渡到鱼眼。鱼眼是观察效果，不能拼接原始鱼眼视频。切换镜头保留当前朝向，点复位键才回到起始方向。半球仅使用自然视角。
 
 在「视角」选「自然广角」，先试均衡。街道、室内可试建筑，滑杆可调节单眼长边视角。切到「投影盘」，左右依次经过等距展开、帕尼尼、透视、球极、等距鱼眼、等立体角，上推扩大视野。靠近刻度会吸附，极限视野随画幅受限。球极保留注视方向，想直接俯看地面可选小行星。拖动投影盘时，面板的其他内容会淡出。松手后重新显示。
 
@@ -279,6 +283,7 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预�
 - 官方沉浸光感可选择 **关、弱、均衡、强、和系统保持一致**。「关」保留基础 UI 样式。效果依赖系统与设备支持情况。
 - Dock 选中页面以高对比图标和文字区分。紧凑播放栏不显示方形悬停底色。手机底栏两侧保留28vp留白，收缩、下移与图标淡入淡出同步过渡，中途反向滚动会接续当前位置。展开播放栏时，Dock 会连续受压避让：上下排列时压低上边缘，并排时向远离播放栏的一侧压缩。展开途中不反复弹跳，取消后平滑恢复。
 - 开启「一镜到底」后，点击或向上拖动紧凑播放栏可展开为播放页，展开过半即开始加载视频，画面就绪后封面渐隐，由视频接替。播放栏展开时保持封面与外层气泡四边等距及对应圆角。关闭系统画中画时，返回的外气泡还原为原来的播放栏，实时视频同时回到封面位置，与播放栏左侧圆弧同心。动画结束后停止播放，过程中不切换截图。
+- 在设置子页面可用系统返回手势逐层退出。镜头参数页返回到镜头列表。目录与面板切换使用弹簧动画，切换中可继续操作。
 - 进入设置子页面时，Dock 和紧凑播放栏一起向左滑出。返回一级页面时滑回。
 - 竖屏保留摄像头避让，手机横屏播放不为摄像头额外留边。底部手势区域仍保留安全距离。桌面全屏下系统顶栏显隐遵循系统窗口能力。
 - 智感握姿支持时，可让文件夹与列表添加按钮适应握持位置。并排底栏根据握持位置沿同一水平线直接交换左右位置，圆形 Dock 靠近握持手、播放栏位于另一侧，不额外抬升或避让。使用控件时延后换位，可在设置中开关。不支持的设备隐藏该开关。
@@ -317,7 +322,7 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预�
 
 ### 隐私与权限
 
-鸿蒙完整版和精简版均声明以下六项权限，与 1.2.0 相同。
+鸿蒙完整版和精简版均声明以下六项权限，与 1.2.1 逐项一致，未新增权限。
 
 | 权限 | 用途 |
 | --- | --- |
@@ -342,4 +347,4 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预�
 
 ## 安装
 
-鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
+鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-1.2.2-b6209507-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-1.2.2-b6209507-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-b6209507.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
