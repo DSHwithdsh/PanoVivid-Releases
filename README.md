@@ -4,12 +4,16 @@ Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像�
 
 - HarmonyOS 1.2.2 b6209507 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-1.2.2-b6209507-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-1.2.2-b6209507-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.2.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-b6209507.txt)
 - [Android 1.2.1 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-preview.apk) · [更新内容与完整用法](RELEASE_1.2.1_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-android.14.txt)
-- [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
+- [iOS / iPadOS 1.2.1 b30 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa) · [SHA-256 校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.2.1_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
 
 ## iOS / iPadOS 安装与使用
 
-适用于 iPhone 和 iPad，最低系统 17。**IPA 未签名，核对 SHA-256 后需自行签名安装。** 覆盖升级请保留应用标识、签名团队与钥匙串权限。首次使用可在「主页 → 导入」练习全景，或从文件和相册打开视频、照片。长按视频画面可以跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。旧普通视频会按全景打开，平面画面可能变形。详见 [iOS 完整用法与设备限制](RELEASE_1.1.6_IOS.md)。
+适用于 iOS / iPadOS 17 及以上的 iPhone 和 iPad。**IPA 未签名，请先核对 SHA-256，再自行签名安装。** 覆盖升级时请沿用原应用标识、签名团队和钥匙串权限。
+
+从「主页 → 导入」练习全景，或从文件和相册打开视频、照片。带有效标记的正前方 180° 片源会自动展开，其余默认按 360° 显示。点顶部角度标签可调整拍摄范围。普通平面影片在球面上会变形。
+
+在「播放设置 → 看点」保存当前时间、方向和镜头。同一帧可标记多个视角，点进度条上的标记即可回看。长按画面可跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。详见 [iOS 完整用法与设备限制](RELEASE_1.2.1_IOS.md)。
 
 ## Android 安装与使用
 

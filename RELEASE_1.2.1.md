@@ -1,3 +1,8 @@
+> [!WARNING]
+> **已知问题提示**：此版本存在**本地视频缺失或无法读取时播放界面可能卡死、无法退出或闪退**的问题（包括开启小窗后返回无法退出、同步文件读取阻塞、渲染线程退出唤醒竞争）。建议直接升级至 [`v1.2.2`](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.2.2)。
+
+---
+
 # Panoplayer（幻瞳界域）1.2.1 · HarmonyOS b6209505
 
 ## 本版更新
@@ -54,18 +59,43 @@
 - 分开看点与进度条触控区域。锁按键仍可环顾，长按不会启动追踪。系统返回先处理设置和播放器，再回原目录。更新说明关闭后不再重复显示。
 - FTP 检查会复核根目录和子目录。串流检查会识别登录页面、跳转失败和临时不可用。网络文件播放失败时提示检查服务器和读取权限。
 
+## iOS / iPadOS 1.2.1 本版更新
+
+[iOS / iPadOS 1.2.1 b30 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa) · [SHA-256 校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.2.1_IOS.md)
+
+**适用于 iOS / iPadOS 17 及以上。安装前请先校验，再自行签名。** 覆盖升级请沿用原应用标识、签名团队和钥匙串权限。
+
+原包 SHA-256 为 `4f89438da9487c37baa67bc538a4abc34dfe61aa5c73f384e5975c6003fdd160`。
+
+### 新增
+
+- 在「播放设置 → 看点」保存时间、视角和镜头。同一帧可记下多个方向，点进度条上的标记回看。支持命名、删除、撤销和原片找回。
+- 自动识别带标记的正前方 180° 半球和反向立体排列。可按视频调整拍摄范围、眼序和单屏预览眼。
+- 观看链接可带上方向、镜头和视野。双方授权后，接力可在接收端确认画面后再暂停发送端。
+- 资源检查支持按状态筛选，从结果跳到文件和目录。全景照片与视频共用投影盘操作演示。
+
+### 调整与修复
+
+- 修复部分网络视频片尾标记漏读、跨设备面板空白和不同网络账号的看点混用。提前播放时保留手动选择。
+- 改进躺卧转屏、从后台或画中画返回时的视角衔接，减少暂停时的重复绘制。
+- 真机 HDR、杜比视界亮度、长时间高分辨率播放和实体双机接力仍待验证。
+
 ## 完整功能与用法
 
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
 - HarmonyOS 1.2.1 b6209505 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b6209505-API26-core-unsigned.hap) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-b6209505.txt)
 - [Android 1.2.1 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-preview.apk) · [更新内容与完整用法](RELEASE_1.2.1_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-Android-1.2.1-android.14-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/SHA256SUMS-1.2.1-android.14.txt)
-- [iOS / iPadOS 1.1.6 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa) · [SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.1.6/PanoVivid-1.1.6-b29-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.1.6_IOS.md)
+- [iOS / iPadOS 1.2.1 b30 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa) · [SHA-256 校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.2.1_IOS.md)
 - 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
 
 ## iOS / iPadOS 安装与使用
 
-适用于 iPhone 和 iPad，最低系统 17。**IPA 未签名，核对 SHA-256 后需自行签名安装。** 覆盖升级请保留应用标识、签名团队与钥匙串权限。首次使用可在「主页 → 导入」练习全景，或从文件和相册打开视频、照片。长按视频画面可以跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。旧普通视频会按全景打开，平面画面可能变形。详见 [iOS 完整用法与设备限制](RELEASE_1.1.6_IOS.md)。
+适用于 iOS / iPadOS 17 及以上的 iPhone 和 iPad。**IPA 未签名，请先核对 SHA-256，再自行签名安装。** 覆盖升级时请沿用原应用标识、签名团队和钥匙串权限。
+
+从「主页 → 导入」练习全景，或从文件和相册打开视频、照片。带有效标记的正前方 180° 片源会自动展开，其余默认按 360° 显示。点顶部角度标签可调整拍摄范围。普通平面影片在球面上会变形。
+
+在「播放设置 → 看点」保存当前时间、方向和镜头。同一帧可标记多个视角，点进度条上的标记即可回看。长按画面可跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。详见 [iOS 完整用法与设备限制](RELEASE_1.2.1_IOS.md)。
 
 ## Android 安装与使用
 
@@ -75,7 +105,7 @@ Android 6.0 及以上请下载 `-preview.apk`，核对校验和后安装。预�
 
 「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。详见 [Android 完整用法](RELEASE_1.2.1_ANDROID.md)。
 
-[各平台更新日志](CHANGELOG.md) · [各平台 SHA-256 校验清单](SHA256SUMS.txt)
+[各平台更新日志](CHANGELOG.md) · [各平台最新安装包 SHA-256 校验清单](SHA256SUMS.txt) · [iOS 1.2.1 b30 校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa.sha256)
 
 ## HarmonyOS 当前版本完整功能与使用方法
 
