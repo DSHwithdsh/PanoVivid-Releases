@@ -1,13 +1,14 @@
 # Panoplayer（幻瞳界域）1.2.2 · Android
 
-**1.2.2-android.16 · 构建号 12202 · 2027-01-01**
+**1.2.2-android.17 · 构建号 12203 · 2027-01-01**
 
-[下载可直接安装的 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.16-preview.apk) · [Android SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-android.16.txt) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.16-unsigned.apk) · [全部发行附件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.2.2)
+[下载可直接安装的 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.17-preview.apk) · [Android SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-android.17.txt) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.17-unsigned.apk) · [全部发行附件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.2.2)
 
 ## 本版更新
 
 ### 新增与改进
 
+- **浏览器下载。** 到「设置 → 关于与更新」点「浏览器下载」，直接获取最新的 Android 签名 APK。也可以先点「检查更新」，看完新旧版本号和更新摘要，再选择「浏览器下载」或「稍后」。安装仍需你确认。
 - **B 站杜比视界。** 在「清晰度」查看当前分集实际可选的视频轨。B 站列出杜比视界却没有返回相应视频，或设备不支持该档位时，播放器会说明原因。在「播放设置 → 画面 → 片源信息」可查看编码、播放通路和解码输出。
 - **视频与照片共用镜头操作。** 在 360° 视频或全景照片里，点一下「自由投影」或「自然广角」就能换镜头，九宫格保持打开。再点已选的镜头进入参数页，长按 0.4 秒可以一步进入。
 - **重置当前镜头。** 「自由投影」恢复 150° 视场角和 50% 曲率，「自然广角」恢复 120° 和「均衡」。观看方向保持不变。完整回放轨迹时手动调镜头，会改为只跟方向。
@@ -15,6 +16,7 @@
 
 ### 修复
 
+- 修复检查失败后一天内不再自动检查的问题。成功后 24 小时内不再自动检查，手动检查随时可用。启动检查还在进行时点「检查更新」也会收到结果。离开更新页后不会突然打开浏览器。
 - 修复部分 B 站杜比视界视频以普通 HEVC 标记下发时被当作 SDR 播放的问题。自动清晰度会优先选可播放的杜比视频轨，包括同时提供 8K 普通视频的情况。手动选择的清晰度仍然优先。
 - 本地视频被移动、清空或撤销授权时，会分别提示。打开前和实际读取时都会检查文件。可重新定位原片，打开中断后可选「返回」或「重试播放」。等待首帧时可以直接退出，触控锁和播放栏封面不会挡住报错。
 - 切换上、下一集或自动续播时，沿播放方向跳过打不开的本地视频。找不到可播放项时留在原位置，保留播放方式。手动点开失效条目仍可重新定位。
@@ -24,7 +26,9 @@
 
 ## 安装和升级
 
-最低支持 Android 6.0。请下载 `PanoVivid-Android-1.2.2-android.16-preview.apk`，核对 SHA-256 后打开安装。这个包经过 R8 优化，已关闭应用调试，沿用 Android 1.0.8、1.1.6、1.2.1 和 1.2.2-android.15 预览版的调试签名，仅供预览。文件名以 `-unsigned.apk` 结尾的包需要自行签名，无法直接安装。覆盖升级要求新旧签名一致。
+从 .15 或 .16 升级时，在「设置 → 关于与更新」点「检查更新」，点「查看发行说明」，在发行页顶部下载文件名含 `android.17-preview.apk` 的签名包。使用 .17 后，「浏览器下载」可直达当前或更新的签名包，不必在不同系统的附件中查找。若无法读取更新列表，可重试或打开项目主页。保留旧的 .15 和 .16 安装包供核对。
+
+最低支持 Android 6.0。请下载 `PanoVivid-Android-1.2.2-android.17-preview.apk`，核对 SHA-256 后打开安装。这个包经过 R8 优化，已关闭应用调试，沿用 Android 1.0.8、1.1.6、1.2.1、1.2.2-android.15 和 .16 预览版的调试签名，仅供预览。文件名以 `-unsigned.apk` 结尾的包需要自行签名，无法直接安装。覆盖升级要求新旧签名一致。
 
 本版继续专注全景。自动识别不到可靠的半球标记时按 360° 展开。普通平面视频同样映射到球面，会出现变形。旧版平面播放、适应与铺满、独立超分插帧、外接字幕和自定义播放按键不再出现在当前界面。旧版的平面标志不会把新播放器带回平面模式。
 
@@ -114,4 +118,4 @@
 
 - 8K、HDR、杜比视界、VR、陀螺仪和高刷新率表现取决于设备。原生杜比输出不额外添加应用色调映射。P5 全景要求原生解码器、可用的 HDR 投影路径及可靠色彩信息。缺少条件会提示具体原因。本次未验证 8K 实播和实体设备上的杜比视界色彩。
 - 安卓使用系统照片选择器、Ultra HDR、画中画和分享面板。此次只同步通用功能，不提供鸿蒙独占的应用接续、碰一碰、隔空传送或握姿识别。
-- 在「设置」可查看教程、版本信息和第三方许可。自动检查更新仅查找 GitHub 的 Android 安装包，可关闭，下载安装由你确认。
+- 在「设置」可查看教程、版本信息和第三方许可。可关闭自动检查更新。发现新版本时可以先读简要说明，再决定是否通过浏览器下载。
