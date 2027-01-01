@@ -1,3 +1,20 @@
+# Panoplayer（幻瞳界域）1.2.5 · 三端更新
+
+2027-01-01 · [v1.2.5 发行页](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.2.5) · [HarmonyOS b6209515](RELEASE_1.2.5.md) · [iOS / iPadOS b33](RELEASE_1.2.5_IOS.md) · [Android 1.2.5-android.20（12502）](RELEASE_1.2.5_ANDROID.md)
+
+## 新增
+
+- 视频和照片共用常用镜头列表，单击按九宫格顺序轮换选中的镜头，双击打开九宫格。双击间隔可选 190、260 或 360 毫秒。
+- 照片观察点可平滑跳转，保存至少两处后可循环导览，触碰画面即可接管。
+- NAS 目录可缓存五分钟并手动刷新。播放画面可用作缩略图，两类缓存均可在本机数据管理中清理。
+
+## 改进与修复
+
+- 改进平板与分屏布局，设置和镜头选项随可用宽度调整。
+- 修复视频看点和照片观察点的分享标题可能带出会话信息的问题，保留正常名称中的字词与百分号。
+
+---
+
 # Panoplayer（幻瞳界域）1.2.4 · 移动端更新
 
 2027-01-01，以下两个版本与 HarmonyOS b6209511 共用 [v1.2.4 发行页](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.2.4)。

@@ -2,34 +2,40 @@
 
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
+- HarmonyOS 1.2.5 b6209515 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-1.2.5-b6209515-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-1.2.5-b6209515-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.5.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/SHA256SUMS-1.2.5-b6209515.txt)
+- Android 1.2.5-android.20（12502）　[下载签名预览 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-Android-1.2.5-android.20-preview.apk) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-Android-1.2.5-android.20-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/SHA256SUMS-1.2.5-android.20.txt) · [Android 完整用法与限制](RELEASE_1.2.5_ANDROID.md)
+- iOS / iPadOS 1.2.5 b33　[未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-1.2.5-b33-ios-arm64-unsigned.ipa) · [校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-1.2.5-b33-ios-arm64-unsigned.ipa.sha256) · [iOS 完整用法与限制](RELEASE_1.2.5_IOS.md)
+- 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
+
+## 1.2.5 三端用法
+
+- **切换镜头**　在手势设置中勾选至少两个常用镜头，单击依次切换，双击打开完整九宫格。双击间隔可选 190、260（默认）或 360 毫秒。
+- **回看照片**　在同一张全景照片保存至少两个观察点，点「一键导览」循环观看。触碰画面即可接管。分享看点或观察点时，对方打开同一原片，核对后导入。
+- **浏览 NAS**　五分钟内重访目录可复用缓存。点「刷新」重读目录，播放后可生成缩略图。在「本机数据管理」清理缓存会保留原片和记录。
+
+<details>
+<summary>历史版本下载与校验</summary>
+
 - HarmonyOS 1.2.4 b6209511 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b6209511-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b6209511-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.4.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/SHA256SUMS-1.2.4-b6209511.txt)
 - Android 1.2.4-android.18（12401）　[下载签名预览 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-Android-1.2.4-android.18-preview.apk) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-Android-1.2.4-android.18-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/SHA256SUMS-1.2.4-android.18.txt) · [Android 完整用法与限制](RELEASE_1.2.4_ANDROID.md)
 - iOS / iPadOS 1.2.4 b31　[未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b31-ios-arm64-unsigned.ipa) · [校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b31-ios-arm64-unsigned.ipa.sha256) · [iOS 完整用法与限制](RELEASE_1.2.4_IOS.md)
-- 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
-
-## 1.2.4 三端用法
-
-单击镜头键依次切换，双击打开九宫格。想把某个方向分享给朋友，可以发送视频看点或照片观察点。对方打开同一原片，核对后导入，重复项会跳过。清理缓存时保留原片和记录。
-
-<details>
-<summary>上一版移动端下载与校验</summary>
 
 - [Android 1.2.2-android.17 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.17-preview.apk) · [更新内容与完整用法](RELEASE_1.2.2_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.17-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-android.17.txt)
 - [iOS / iPadOS 1.2.1 b30 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa) · [SHA-256 校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.2.1_IOS.md)
 
 </details>
 
-## iOS / iPadOS 安装与使用
+## iOS / iPadOS 1.2.5 b33 安装与使用
 
 适用于 iOS / iPadOS 17 及以上的 iPhone 和 iPad。**IPA 未签名，请先核对 SHA-256，再自行签名安装。** 覆盖升级时请沿用原应用标识、签名团队和钥匙串权限。
 
 从「主页 → 导入」练习全景，或从文件和相册打开视频、照片。带有效标记的正前方 180° 片源会自动展开，其余默认按 360° 显示。点顶部角度标签可调整拍摄范围。普通平面影片在球面上会变形。
 
-在「播放设置 → 看点」保存当前时间、方向和镜头。同一帧可标记多个视角，点进度条上的标记即可回看。长按画面可跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。详见 [iOS 完整用法与设备限制](RELEASE_1.2.4_IOS.md)。
+在「播放设置 → 看点」保存当前时间、方向和镜头。同一帧可标记多个视角，点进度条上的标记即可回看。长按画面可跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。详见 [iOS 完整用法与设备限制](RELEASE_1.2.5_IOS.md)。
 
-## Android 安装与使用
+## Android 1.2.5-android.20（12502）安装与使用
 
-Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`，核对校验和后安装。预览包沿用同一调试签名，关闭应用调试。1.0.8、1.1.6、1.2.1、1.2.2-android.15、.16 和 .17 同签名预览版可覆盖升级。本版尚未实测覆盖安装。自行签名请下载 `-unsigned.apk`。
+Android 6.0 及以上请下载 `PanoVivid-Android-1.2.5-android.20-preview.apk`，核对校验和后安装。预览包关闭应用调试，沿用 1.2.4-android.18 的调试签名。覆盖升级需保持签名一致。本版尚未实测覆盖安装。自行签名请下载 `-unsigned.apk`。
 
 在「设置 → 关于与更新」查看完整版本号和更新摘要。用 .17 或更新版本时，点「浏览器下载」直接获取签名 APK。旧版请用本页顶部的 Android 安装包链接覆盖升级。
 
@@ -39,11 +45,13 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 
 本地视频无法读取时可重新定位，未出画时可以直接返回。文件恢复后点「重试播放」。自动续播和手动切集会跳过不可读的本地条目。
 
-「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。B 站杜比视界可在「清晰度」中选择。自动模式优先选择设备支持的杜比轨，B 站未返回该轨时会显示原因。详见 [Android 完整用法](RELEASE_1.2.4_ANDROID.md)。
+「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。B 站杜比视界可在「清晰度」中选择。自动模式优先选择设备支持的杜比轨，B 站未返回该轨时会显示原因。详见 [Android 完整用法](RELEASE_1.2.5_ANDROID.md)。
 
 [各平台更新日志](CHANGELOG.md) · [各平台 SHA-256 校验清单](SHA256SUMS.txt)
 
-## HarmonyOS 当前版本完整功能与使用方法
+## HarmonyOS 1.2.5 b6209515 完整功能与使用方法
+
+[本版更新与验证范围](RELEASE_1.2.5.md) · [三端发行页](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.2.5)
 
 ### 第一次使用
 
@@ -114,11 +122,13 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 
 请使用已展开的等距柱状素材。普通视频也会被映射到球面，可能变形。暂不支持任意网格投影、未经标定的专用相机布局和直接打开 .insv。
 
-单指或鼠标拖动改变方向，双指缩放改变视野。控件已显示时，拖动或缩放会让控件暂时淡出。松手后恢复原来的显示状态。在 360° 视频里，单击左侧镜头按钮，等 260 毫秒即可切换到下一个视角。在这段时间内再点一次会直接打开九宫格，当前镜头保持不变。开启陀螺仪时以当前握姿为起点，左右转身或抬起、压低手机即可环顾。拧动手机不会带动画面翻滚。改变坐姿后可以点复位。防抖可减轻手持微颤。VR 分屏可用于兼容素材。
+单指或鼠标拖动改变方向，双指缩放改变视野。控件已显示时，拖动或缩放会让控件暂时淡出。松手后恢复原来的显示状态。在 360° 视频里，单击左侧镜头按钮，等设定的双击间隔结束即可切换到下一个视角。在这段时间内再点一次会直接打开九宫格，当前镜头保持不变。开启陀螺仪时以当前握姿为起点，左右转身或抬起、压低手机即可环顾。拧动手机不会带动画面翻滚。改变坐姿后可以点复位。防抖可减轻手持微颤。VR 分屏可用于兼容素材。
 
 点标题下方的转向标签，或打开「播放设置 → 转向」。选「手动拖动」可只用手指或鼠标环顾。选「陀螺仪」后再调防抖和躺卧观看。自然适合日常环顾，稳定加强微颤过滤，灵敏减少跟手延迟，电影让转向更缓和。躺下时拿稳设备，再开启「躺卧观看」，起身后关闭。想沿拍摄者的前进方向看，可选择「智能跟随」。
 
-**循环切换**　视频和照片按九宫格顺序切换。自然视角 → 自然广角 → 超广角 → 小行星 → 地包天 → 鱼眼 → 圆柱 → 自由投影 → 投影盘 → 自然视角。单击保留观察方向，不打开参数页或演示。两次点击相隔超过 260 毫秒会切换两次。
+**双击间隔和常用镜头**　在「设置 → 手势与外设」选择双击间隔，灵敏 190 毫秒、标准 260 毫秒（默认）、舒缓 360 毫秒。视频和照片共用设置。在「常用镜头轮换」保留至少两个镜头，点「恢复全部」可重新启用九个。单击从当前镜头之后按九宫格顺序找到下一个常用镜头。双击始终可选全部九个镜头。
+
+**循环切换**　视频和照片按九宫格顺序切换。自然视角 → 自然广角 → 超广角 → 小行星 → 地包天 → 鱼眼 → 圆柱 → 自由投影 → 投影盘 → 自然视角。单击保留观察方向，不打开参数页或演示。两次点击相隔超过设定间隔会切换两次。
 
 **调整镜头**　在 360° 视频和全景照片的「视角」里，点一次未选中的「自由投影」或「自然广角」只切换镜头。再点已选镜头，或直接长按 400 毫秒，即可打开参数面板。点「重置」将自由投影恢复到 150°、曲率 50%，自然广角恢复到 120°、均衡模式。当前观看方向保持不变。
 
@@ -147,9 +157,11 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 
 **为同一张照片标记多个观察点**　转到想保留的方向，调整镜头和缩放，点「观察点 → 标记当前观察点」。点列表中的名称回到该视角。点「⋯」可重命名、分享或删除。可多选分享或全选，清空本图前需确认。演示照片不保存观察点。
 
+**观察点导览**　在同一张全景照片上保存至少两个观察点，点「观察点 → 一键导览」。画面按列表顺序循环，每次转向约 1 秒，停留 2.2 秒。底部显示名称和进度，可暂停、继续或停止。触摸画面、拖动、缩放或用键盘导航时立即接管。单点跳转约半秒，会沿较短的方向转过全景接缝。
+
 **导入照片观察点**　打开同一张原图，点「观察点 → 导入」，选择 `.panophotopoints.json`。核对照片后确认，重复项会跳过。删除或导入后可以撤销。每份文件最多 200 个观察点，保存在「下载 → 应用目录 → 全景观察点」。
 
-**打开照片**　在「主页 → 导入 → 全景照片」下选择文件或相册。相册只显示图片，视频入口只显示视频。建议使用宽高比为 2∶1 的等距柱状 JPEG。单指拖动环顾。两指一起移动调整朝向，同时捏合缩远、张开放大。轻点画面显隐工具栏，右上角复位。单击底部镜头按钮切换视角，260 毫秒内双击打开视角设置，投影盘的操作和视频相同。桌面模式下右键选择「保存取景到文件」可直接选目录。
+**打开照片**　在「主页 → 导入 → 全景照片」下选择文件或相册。相册只显示图片，视频入口只显示视频。建议使用宽高比为 2∶1 的等距柱状 JPEG。单指拖动环顾。两指一起移动调整朝向，同时捏合缩远、张开放大。轻点画面显隐工具栏，右上角复位。单击底部镜头按钮切换视角，在设定间隔内双击打开视角设置，投影盘的操作和视频相同。桌面模式下右键选择「保存取景到文件」可直接选目录。
 
 **切换镜头**　自然视角缩远会经过超广角进入小行星。选择地包天后再缩近、缩远可保留倒置方向。鱼眼、圆柱、自由投影、自然广角和投影盘在缩放时保留当前镜头。自由投影可调曲率，自然广角可开建筑校正。投影盘横向改变镜头，纵向调节视野。也可拖动视野滑块。
 
@@ -170,7 +182,7 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 - 在「转向 → 追踪构图与速度」选择「原位置」保持选点时的构图，也可选择「居中」「左三分」「右三分」。从特殊镜头或双屏输出选点时会临时切换到单屏自然视角，所选方向会先移到画面中央。可选柔和、均衡、紧跟三档速度。
 - 「自动取景」默认关闭。开启后，目标持续变大时视野稍微放宽，变小时视野收窄。相对刚锁定时最多调整 18°，保持在 45° 到 110° 之间。
 - 短时遮挡时保持当前视角，连续确认相符图案后继续跟随。长时间遮挡、快速运动、极边缘和相似纹理可能导致丢失或跟错。可重新长按选择。选点不保存人脸身份，无法跨场景自动认人。
-- 主体追踪会临时暂停陀螺仪控制与轨迹回放。拖动、缩放、跳转或切换镜头可结束追踪。点「停止追踪」恢复之前的镜头与方向。
+- 主体追踪会临时暂停陀螺仪控制与轨迹回放。拖动、缩放或跳转可结束追踪。切换镜头前请先停止追踪。点「停止追踪」恢复之前的镜头与方向。
 - 在可跳转的点播视频中，锁定后点「转向 → 录制跟随」。暂停时不计时，追踪中断或手动接管后仍可继续录制，点「停止并保存」结束。保存的是视角轨迹，无需重新编码视频。
 - 「画面 → 双鱼眼」只适用于规则左右双圆单目素材，可调镜头全角。开关与角度按视频保存，双鱼眼拼接与立体分眼互斥。具体相机的标定和拼接效果需用对应素材验证。
 
@@ -195,6 +207,8 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 在「设置 → 播放」分别开关「进度条看点标记」和「看点视角预览」。预览最多在本机加密缓存 256 张，不写进相册，不随投送、接续或轨迹分享。旧看点或缓存被清理后可按文字选择。回到原帧并确认视角后，播放器会尝试补图。关闭预览会清除小图，保留时间、方向和名称。
 
 ### 分享和导入看点
+
+分享视频看点或照片观察点时，含会话凭据、嵌套登录参数、本机路径或编码片段的名称会替换为「全景看点」。普通词语和「海岸 100%」等标题可保留。跨设备分享还会检查多层编码和带登录信息的链接。
 
 1. 在「播放设置 → 看点」点一行的「⋯ → 分享」，或点面板上的「分享」勾选多条。点「当前组」可选中正在预览的一组，未打开预览组时按同一秒选取。也可「全选」。每份文件最多 500 条，180° 与 360° 请分开分享。
 2. 点「分享已选」后，在系统面板选择接收方。文件保存在「下载 → 应用目录 → 全景看点」。也可从最近播放、资料库或播放列表中打开视频菜单，点「分享看点」，无需先播放。
@@ -279,9 +293,11 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 
 ### 连接自己的 NAS 或文件服务器
 
+重新进入网络目录时，五分钟内可直接显示本机缓存。要看服务器上的最新变化，点右上角「刷新」。目录最多缓存 64 个、合计不超过 2 MiB。可用的播放画面会生成缩略图，最多 64 张、合计不超过 8 MiB。没有可用画面时显示播放图标。应用不会为了生成缩略图下载完整视频。编辑或移除连接会清除该连接的缓存。也可在「设置 → 本机数据管理」查看两类占用并清理，原片、轨迹、看点、观察点和连接配置都会保留。当 NAS 未提供文件大小和修改时间时，同一路径替换视频后可能仍显示旧缩略图。请重新播放或清理缓存。
+
 返回上级目录失败时，当前列表和搜索条件会保留。恢复连接后点「重试」，也可在重试期间点「返回资料库」取消请求。
 
-网络文件和 RTMP 共用原生 C/C++ 模块。SMB 使用动态链接的 libsmb2（LGPL-2.1-or-later），WebDAV 和 FTP 使用 libcurl，TLS 支持由 Mbed TLS 提供。两种 HAP 均在 `resources/rawfile/licenses/SMB-SOURCE.zip` 中提供 libsmb2 对应源码、许可与替换说明。
+网络文件和 RTMP 共用原生 C/C++ 模块。SMB 使用动态链接的 libsmb2（LGPL-2.1-or-later），WebDAV 和 FTP 使用 libcurl，TLS 支持由 Mbed TLS 提供。两种 HAP 均在 `resources/rawfile/licenses/` 目录的 SMB 压缩包中提供 libsmb2 对应源码、许可与替换说明。
 
 在文件夹首页点击浮动「+」中的「添加远程服务器」。保存后从「网络文件」浏览。给连接命名，选择协议，填好账号和起始路径，点 **测试连接** 确认能够列出目录，再保存。
 
@@ -400,4 +416,4 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`�
 
 ## 安装
 
-鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b6209511-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b6209511-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/SHA256SUMS-1.2.4-b6209511.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
+鸿蒙版适用于 HarmonyOS API 26、arm64 设备。下载[完整版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-1.2.5-b6209515-API26-unsigned.hap)可启用 B 站插件，或选择不含该插件的[精简版 HAP](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/PanoVivid-1.2.5-b6209515-API26-core-unsigned.hap)。两个版本使用同一应用标识，任选其一。请先核对[下载文件的 SHA-256](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.5/SHA256SUMS-1.2.5-b6209515.txt)，再使用自己的设备授权签名安装。覆盖更新时需与原安装签名兼容。
