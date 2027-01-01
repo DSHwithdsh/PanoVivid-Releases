@@ -27,18 +27,22 @@
 
 ## Android 1.2.2 本版更新
 
-- [Android 1.2.2 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.15-preview.apk) · [更新内容与完整用法](RELEASE_1.2.2_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.15-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-android.15.txt)
+- [Android 1.2.2-android.16 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.16-preview.apk) · [更新内容与完整用法](RELEASE_1.2.2_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.16-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-android.16.txt)
 
-安卓构建号 12201，最低支持 Android 6.0。直接安装请选择预览包。沿用上一版预览签名，覆盖安装可保留应用数据。
+安卓构建号 12202，最低支持 Android 6.0。直接安装请选择 `android.16-preview.apk` 结尾的文件。本次保留 android.15 供旧版核对。沿用上一版预览签名，覆盖安装可保留应用数据。
+
+本次已验证 Android 17 模拟器的访客播放与杜比 P8.4 样片识别。B 站需向当前账号提供对应视频轨。原生杜比显示和会员视频实播仍需在具备条件的设备上验证。
 
 ### 新增与改进
 
+- **B 站杜比视界。** 在「清晰度」查看当前分集实际可选的视频轨。B 站列出杜比视界却没有返回相应视频，或设备不支持该档位时，播放器会说明原因。在「播放设置 → 画面 → 片源信息」可查看编码、播放通路和解码输出。
 - **视频与照片共用镜头操作。** 在 360° 视频或全景照片里，点一下「自由投影」或「自然广角」就能换镜头，九宫格保持打开。再点已选的镜头进入参数页，长按 0.4 秒可以一步进入。
 - **重置当前镜头。** 「自由投影」恢复 150° 视场角和 50% 曲率，「自然广角」恢复 120° 和「均衡」。观看方向保持不变。完整回放轨迹时手动调镜头，会改为只跟方向。
 - **逐层返回。** 在参数页点「返回镜头」回到九宫格，点「完成」收起面板。文件夹、播放列表、网络目录和工具面板的过渡更连贯，切换时能立即继续操作。返回手势沿用 Android 系统设置。
 
 ### 修复
 
+- 修复部分 B 站杜比视界视频以普通 HEVC 标记下发时被当作 SDR 播放的问题。自动清晰度会优先选可播放的杜比视频轨，包括同时提供 8K 普通视频的情况。手动选择的清晰度仍然优先。
 - 本地视频被移动、清空或撤销授权时，会分别提示。打开前和实际读取时都会检查文件。可重新定位原片，打开中断后可选「返回」或「重试播放」。等待首帧时可以直接退出，触控锁和播放栏封面不会挡住报错。
 - 切换上、下一集或自动续播时，沿播放方向跳过打不开的本地视频。找不到可播放项时留在原位置，保留播放方式。手动点开失效条目仍可重新定位。
 - 修复部分文件提供方停止发送数据时，退出视频后后台仍在等待的问题。
