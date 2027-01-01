@@ -3,9 +3,21 @@
 Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像播放器。可观看 360° 全景、180° 半球视频和全景照片。用手指或陀螺仪环顾、保存取景，或录下观看轨迹，分享给拥有同一段视频的人。
 
 - HarmonyOS 1.2.4 b6209511 未签名 HAP　[完整版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b6209511-API26-unsigned.hap) · [精简版](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b6209511-API26-core-unsigned.hap) · [本版更新与用法](RELEASE_1.2.4.md) · [鸿蒙校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/SHA256SUMS-1.2.4-b6209511.txt)
+- Android 1.2.4-android.18（12401）　[下载签名预览 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-Android-1.2.4-android.18-preview.apk) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-Android-1.2.4-android.18-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/SHA256SUMS-1.2.4-android.18.txt) · [Android 完整用法与限制](RELEASE_1.2.4_ANDROID.md)
+- iOS / iPadOS 1.2.4 b31　[未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b31-ios-arm64-unsigned.ipa) · [校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b31-ios-arm64-unsigned.ipa.sha256) · [iOS 完整用法与限制](RELEASE_1.2.4_IOS.md)
+- 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
+
+## 1.2.4 三端用法
+
+单击镜头键依次切换，双击打开九宫格。想把某个方向分享给朋友，可以发送视频看点或照片观察点。对方打开同一原片，核对后导入，重复项会跳过。清理缓存时保留原片和记录。
+
+<details>
+<summary>上一版移动端下载与校验</summary>
+
 - [Android 1.2.2-android.17 安装包](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.17-preview.apk) · [更新内容与完整用法](RELEASE_1.2.2_ANDROID.md) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/PanoVivid-Android-1.2.2-android.17-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.2/SHA256SUMS-1.2.2-android.17.txt)
 - [iOS / iPadOS 1.2.1 b30 未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa) · [SHA-256 校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.1/PanoVivid-1.2.1-b30-ios-arm64-unsigned.ipa.sha256) · [iOS 本版更新与完整用法](RELEASE_1.2.1_IOS.md)
-- 如需平面播放，可使用[鸿蒙 1.0.9](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.9)、[Android 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8) 或 [iOS 1.0.8](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/tag/v1.0.8)。
+
+</details>
 
 ## iOS / iPadOS 安装与使用
 
@@ -13,11 +25,11 @@ Panoplayer 是一款面向 HarmonyOS、iOS、iPadOS 和 Android 的全景影像�
 
 从「主页 → 导入」练习全景，或从文件和相册打开视频、照片。带有效标记的正前方 180° 片源会自动展开，其余默认按 360° 显示。点顶部角度标签可调整拍摄范围。普通平面影片在球面上会变形。
 
-在「播放设置 → 看点」保存当前时间、方向和镜头。同一帧可标记多个视角，点进度条上的标记即可回看。长按画面可跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。详见 [iOS 完整用法与设备限制](RELEASE_1.2.1_IOS.md)。
+在「播放设置 → 看点」保存当前时间、方向和镜头。同一帧可标记多个视角，点进度条上的标记即可回看。长按画面可跟随主体并录制视角轨迹。iPad 支持桌面布局和外设。详见 [iOS 完整用法与设备限制](RELEASE_1.2.4_IOS.md)。
 
 ## Android 安装与使用
 
-Android 6.0 及以上请下载 `PanoVivid-Android-1.2.2-android.17-preview.apk`，核对校验和后安装。预览包沿用同一调试签名，关闭应用调试。1.0.8、1.1.6、1.2.1、1.2.2-android.15 和 .16 同签名预览版可覆盖升级。自行签名请下载 `-unsigned.apk`。
+Android 6.0 及以上请下载 `PanoVivid-Android-1.2.4-android.18-preview.apk`，核对校验和后安装。预览包沿用同一调试签名，关闭应用调试。1.0.8、1.1.6、1.2.1、1.2.2-android.15、.16 和 .17 同签名预览版可覆盖升级。本版尚未实测覆盖安装。自行签名请下载 `-unsigned.apk`。
 
 在「设置 → 关于与更新」查看完整版本号和更新摘要。用 .17 或更新版本时，点「浏览器下载」直接获取签名 APK。旧版请用本页顶部的 Android 安装包链接覆盖升级。
 
@@ -27,7 +39,7 @@ Android 6.0 及以上请下载 `PanoVivid-Android-1.2.2-android.17-preview.apk`�
 
 本地视频无法读取时可重新定位，未出画时可以直接返回。文件恢复后点「重试播放」。自动续播和手动切集会跳过不可读的本地条目。
 
-「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。B 站杜比视界可在「清晰度」中选择。自动模式优先选择设备支持的杜比轨，B 站未返回该轨时会显示原因。详见 [Android 完整用法](RELEASE_1.2.2_ANDROID.md)。
+「设置」、文件夹和网络目录里的资源检查都可以按状态筛选和跳转。清理前会复核所有失效地址。可在「网络串流」粘贴链接，在「设置 → 插件与 B 站账号」选择是否启用插件。B 站杜比视界可在「清晰度」中选择。自动模式优先选择设备支持的杜比轨，B 站未返回该轨时会显示原因。详见 [Android 完整用法](RELEASE_1.2.4_ANDROID.md)。
 
 [各平台更新日志](CHANGELOG.md) · [各平台 SHA-256 校验清单](SHA256SUMS.txt)
 

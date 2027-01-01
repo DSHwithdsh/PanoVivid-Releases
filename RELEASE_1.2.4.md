@@ -1,3 +1,25 @@
+## iOS / iPadOS 1.2.4 b31
+
+[未签名 IPA](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b31-ios-arm64-unsigned.ipa) · [校验文件](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-1.2.4-b31-ios-arm64-unsigned.ipa.sha256) · [iOS 完整用法与限制](https://github.com/DSHwithdsh/PanoVivid-Releases/blob/main/RELEASE_1.2.4_IOS.md)
+
+相对 1.2.1 b30，视频和照片可双击镜头键打开九宫格，分享看点与照片观察点。打开同一原片后核对并导入，可撤销新增项。在「设置 → 播放 → 本机数据管理」查看记录和清理缓存。改进画中画失败提示、网络断线恢复和收藏搜索播放。
+
+适用于 iOS / iPadOS 17 及以上。请先校验，再自行签名安装。覆盖升级与真机播放仍待验证。
+
+## Android 1.2.4-android.18（12401）
+
+[下载签名预览 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-Android-1.2.4-android.18-preview.apk) · [自行签名用 APK](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/PanoVivid-Android-1.2.4-android.18-unsigned.apk) · [Android 校验清单](https://github.com/DSHwithdsh/PanoVivid-Releases/releases/download/v1.2.4/SHA256SUMS-1.2.4-android.18.txt) · [Android 完整用法与限制](https://github.com/DSHwithdsh/PanoVivid-Releases/blob/main/RELEASE_1.2.4_ANDROID.md)
+
+### Android 1.2.4-android.18 更新摘要
+
+- 接入统一核心，支持双击切镜头、分享视频看点与照片观察点。
+- 新增本机数据与缓存清理、画中画及 NAS 断网防卡死等十项优化。
+- 保留 16 KiB 对齐、API 23 兼容与原预览签名，可直接覆盖升级。
+
+Android 6.0 起可用。请核对校验和后安装预览包。沿用 .15 至 .17 的调试签名，关闭应用调试。单击轮换镜头，双击打开九宫格。签名与对齐已验证，实际覆盖安装和设备播放仍待验证。
+
+---
+
 # Panoplayer（幻瞳界域）1.2.4 · HarmonyOS b6209511
 
 ## 本版更新
